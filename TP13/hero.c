@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-#include <windows.h>
 
 void menu() {
 	printf("Que voulez-vous faire ?\n");
@@ -50,7 +49,7 @@ int buy_potion(int *nb_potion, int *gold) {
 }
 
 int fight(int *life, int *xp, int *level, int *gold) {
-	int toss = (rand() % (20 - 0 + 1)) + 0;
+	int toss = (rand() % (20 - 0 + 1)) + 0;  // min + rand() % (max - min + 1)
 	int end = 0, degat = 0;
 	printf("toss: %d\n", toss);
 
@@ -72,12 +71,11 @@ int fight(int *life, int *xp, int *level, int *gold) {
 }
 
 int main(void) {
-	system("clear");
-	SetConsoleOutputCP(CP_UTF8);
+
 	int choix = -1;
 	int life = 100, gold=50, nb_potion=1, xp=0, level=1;
 	int end;
-	srand((unsigned int)time(NULL));
+	srand(time(NULL));
 
 	do {
 		show_hero(life, gold, nb_potion, xp, level);
