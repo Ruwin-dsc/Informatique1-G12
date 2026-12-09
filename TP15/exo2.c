@@ -10,22 +10,3 @@ appliquerRemise applique une remise en pourcentage à un produit.
 
 Afficher le catalogue, appliquer 20 % de remise sur l'écran, puis réafficher le catalogue.
 */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
