@@ -10,3 +10,24 @@ appliquerRemise applique une remise en pourcentage à un produit.
 
 Afficher le catalogue, appliquer 20 % de remise sur l'écran, puis réafficher le catalogue.
 */
+
+#include "produit.h"
+
+int main() {
+    produit catalogue[PRODUIT_TAILLE] = {
+        {"Clavier", 49.90, 12},
+        {"Souris", 19.90, 30},
+        {"Ecran", 189.00, 4}
+    };
+
+    // Afficher le catalogue
+    afficherCatalogue(catalogue);
+
+    // Appliquer une remise de 20 % sur l'écran
+    appliquerRemise(&catalogue[2], TAUX_REMISE);
+
+    // Réafficher le catalogue
+    afficherCatalogue(catalogue);
+
+    return 0;
+}
